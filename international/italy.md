@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Italy
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 13 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -29,4 +29,4 @@
 | **Barclays** | Capital Markets Off Cycle Internship Programme 2027 Milan | Milano +1 | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/the-medelan-building-milan/capital-markets-off-cycle-internship-programme-2027-milan_jr-0000124900) | Sep 14 |
 | **Barclays** | Banking Off Cycle Internship Programme 2027 Milan | Milano +1 | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/the-medelan-building-milan/banking-off-cycle-internship-programme-2027-milan_jr-0000124539) | Sep 14 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

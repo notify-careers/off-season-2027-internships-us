@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Taiwan
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 17 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -33,4 +33,4 @@
 |---|---|---|---|---|
 | **Amazon** | Robotics - Applied Scientist II Intern / Co-op - 2027 (Robotics, Perception, Manipulation, Locomotion, Planni… | Zhubei City | [Apply](https://www.amazon.jobs/en/jobs/10599510) | Nov 8 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # Winter & Spring 2027 Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 745 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -754,4 +754,4 @@
 | **Procter & Gamble** | Design Co-op Spring 2027 | Cincinnati, OH | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/cincinnati-general-offices/design-co-op-spring-2027_r000156511) | Jul 31 |
 | **Katz, Sapper & Miller** | Tax Intern (Spring 2027) | Cincinnati, OH | [Apply](https://ksmcpa.wd12.myworkdayjobs.com/ksmcareers/job/cincinnati/tax-intern--spring-2027-_r-100167) | Jan 7 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

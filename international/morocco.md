@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Morocco
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 7 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -18,4 +18,4 @@
 | **Procter & Gamble** | Engineering/Manufacturing Winter Internship Summit | Casablanca-Settat +1 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/casablanca/engineering-manufacturing-winter-internship-summit_r000158530) | Sep 4 |
 | **Procter & Gamble** | Marketing Winter Internship Summit | Casablanca-Settat +1 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/casablanca/marketing-winter-internship-summit_r000158531) | Sep 4 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

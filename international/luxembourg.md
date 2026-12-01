@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Luxembourg
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 8 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -24,4 +24,4 @@
 | **Linklaters LLP** | Legal Intern Luxembourg - 6-month internship | Ile-de-France +1 | [Apply](https://linklaters.wd3.myworkdayjobs.com/linklaters/job/luxembourg/legal-intern-luxembourg----6-month-internship_r00003880) | Sep 17 |
 | **Rothschild & Co** | Stage Comptabilité et Reporting Luxembourg – Janvier 2027 (Internship – 6 months) | Luxembourg | [Apply](https://rothschildandco.wd3.myworkdayjobs.com/rothschildandco_lateral/job/luxembourg/stage-comptabilit-et-reporting-luxembourg---janvier-2027--internship---6-months-_jr016376) | Sep 3 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

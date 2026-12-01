@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Malaysia
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 20 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -36,4 +36,4 @@
 | **Texas Instruments** | 2027 Intake Information Technology Intern (6 Months Internship Duration) | Malacca | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25012715) | Oct 13 |
 | **Resmed** | People Shared Service Intern (November Intake - Preferably 6-Month Duration) | Kuala Lumpur | [Apply](https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/kuala-lumpur-malaysia/people-shared-service-intern_jr_053502) | Sep 26 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # Fall 2027 Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 51 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -60,4 +60,4 @@
 | **Marathon Petroleum** | Intern/Co-op - Accounting (Fall 2027) | Denver, CO +2 | [Apply](https://mpc.wd1.myworkdayjobs.com/mpccareers/job/findlay-ohio/intern-co-op---accounting--fall-2027-_00023353) | Sep 2 |
 | **ACLU** | Fall 2027 National Security Fellowship, National Security Project | New York, NY | [Apply](https://job-boards.greenhouse.io/aclu/jobs/8766173002) | Sep 2 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Belgium
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 23 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -39,4 +39,4 @@
 | **Mondelez International** | Internship Mondelez (LU,Milka,Oreo) Brand Manager Assistant (M/F/X) – 6 months internship – Mechelen (near Br… | Mechelen +1 | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/external/job/mechelen-belgium/internship-mondelez--lu-milka-oreo--brand-manager-assistant--m-f-x----6-months-internship---mechelen--near-brussels----january-2027_r-177172) | Sep 14 |
 | **Mondelez International** | Internship Mondelēz (Lu, Oreo, Milka…) Consumer & Shopper Insights (M/F/X) – 6 months – Start Jan 2027 - Mech… | Mechelen +1 | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/external/job/mechelen-belgium/internship-mondelz--lu--oreo--milka---consumer---shopper-insights--m-f-x----6-months---start-jan-2027---mechelen--belgium-_r-176327) | Sep 7 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

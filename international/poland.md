@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Poland
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 10 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -21,4 +21,4 @@
 | **Biogen** | Contract support Internship (12-months program) | Warsaw +1 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/warsaw-poland/contract-support-internship--12-months-program-_req24076) | Sep 14 |
 | **Linklaters LLP** | HR Administration Intern (6-month FTC) | Masovian Voivodeship | [Apply](https://linklaters.wd3.myworkdayjobs.com/linklaters/job/warsaw/hr-administration-intern--6-month-ftc-_r00015913) | Sep 3 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

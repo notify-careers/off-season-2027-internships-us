@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Ireland
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 14 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -30,4 +30,4 @@
 | **TD** | 2027 Technology Internship - AI-Native Data Platform Engineering - 6-month Internship (January – July) | Dublin +1 | [Apply](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/dublin-ireland/xmlname-2027-technology-internship---ai-native-data-platform-engineering---6-month-internship--january---july-_r_1513790-1) | Sep 30 |
 | **TD** | 2027 Technology Internship - Valuation Services Software Engineer - 6-month Internship (January – July) | Dublin +1 | [Apply](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/dublin-ireland/xmlname-2027-technology-internship---valuation-services-software-engineer---6-month-internship--january---july-_r_1513793) | Sep 30 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

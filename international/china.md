@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in China
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 36 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -52,4 +52,4 @@
 | **Manulife** | Co-op Program Intern 6-months – Investment Management | Hong Kong | [Apply](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/hong-kong/co-op-program-intern-6-months---investment-management_jr26090313) | Sep 7 |
 | **Goldman Sachs** | 2026 \| APEJ \| Hong Kong \| Global Investment Research, Macro, Portfolio Strategy \| Seasonal / Off-cycle Intern… | Hong Kong | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/183898) | Sep 6 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

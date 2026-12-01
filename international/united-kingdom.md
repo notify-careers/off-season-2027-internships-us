@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in United Kingdom
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 93 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -114,4 +114,4 @@
 | **PSP Investments** | Intern, Credit Investments - London (Off-Cycle January – June 2027) | Greater London +1 | [Apply](https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/london/intern--credit-investments---london--off-cycle-january---june-2027-_r4853) | Sep 2 |
 | **PSP Investments** | Intern, Real Estate Investments – London (Off-Cycle January – June 2027) | Greater London +1 | [Apply](https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/london/intern--real-estate-investments---london--off-cycle-january---june-2027-_r4851) | Sep 2 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

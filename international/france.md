@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in France
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 79 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -95,4 +95,4 @@
 | **Houlihan Lokey** | 6-Month Off-Cycle Internship - Corporate Finance (M&A) | Paris +1 | [Apply](https://hl.wd1.myworkdayjobs.com/campus/job/paris-france/xmlname-6-month-off-cycle-internship---corporate-finance--m-a-_r3334) | Sep 15 |
 | **Goldman Sachs** | 2027 \| EMEA \|Paris \|Asset Management, Client Solutions Group - Third Party Wealth\| Seasonal/Off-Cycle (French… | Paris +1 | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/184029) | Sep 7 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

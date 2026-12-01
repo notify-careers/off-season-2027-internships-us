@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Switzerland
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 42 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -63,4 +63,4 @@
 | **Roche** | Clinical Master Production Scheduling Intern (for 12 month in Kaiseraugst) | Aargau | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/kaiseraugst/clinical-master-production-scheduling-intern--for-12-month-in-kaiseraugst-_202608-122382) | Sep 3 |
 | **Roche** | Internship: PMO & Technical Coordinator / Operations & Change Enabler in Basel (12 months as of November 2026) | Basel +1 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/basel/internship--pmo---technical-coordinator---operations---change-enabler-in-basel--12-months-as-of-november-2026-_202608-121063) | Sep 2 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

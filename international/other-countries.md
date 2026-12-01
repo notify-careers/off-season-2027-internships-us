@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027: other countries
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 60 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -81,4 +81,4 @@
 | **Betfair Romania** | Internship Site Reliability Engineer - FanDuel (6 months), Hybrid | Cluj-Napoca, Romania | [Apply](https://flutterbe.wd3.myworkdayjobs.com/bfromania_external/job/cluj-napoca-romania/internship-site-reliability-engineer---fanduel--6-months---hybrid_jr141363-1) | Sep 24 |
 | **Barclays** | Private Bank and Wealth Management Off Cycle Internship Programme 2027 Monaco | Monaco | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/monaco---default-legacy-site/private-bank-and-wealth-management-off-cycle-internship-programme-2027-monaco_jr-0000124680) | Sep 7 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

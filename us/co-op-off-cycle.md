@@ -1,6 +1,6 @@
 # Co-op & Off-Cycle Internships 2027 (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 736 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -745,4 +745,4 @@
 | **Dematic** | Controls Engineer - Co-Op | Grand Rapids, MI | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/grand-rapids-mi-united-states/controls-engineer---co-op_jr-0089161) | Mar 17 |
 | **Regal Rexnord** | Manufacturing Engineering Co-Op | Florence, KY | [Apply](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/florence-kentucky-united-states/manufacturing-engineering-co-op_r26_00665) | Feb 11 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

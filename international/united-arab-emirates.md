@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in United Arab Emirates
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 6 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -22,4 +22,4 @@
 | **Barclays** | Private Bank and Wealth Management Off Cycle Internship Programme 2027 Dubai | Dubai International Financial Centre +1 | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/dubai-international-financial-centre-dubai/private-bank-and-wealth-management-off-cycle-internship-programme-2027-dubai_jr-0000124665) | Sep 7 |
 | **Goldman Sachs** | 2027 \| EMEA \| Dubai \| Asset Management, Client Solutions Group - Third Party Wealth \| Seasonal/Off-Cycle | Dubai | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/183943) | Sep 6 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

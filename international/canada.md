@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Canada
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 676 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -697,4 +697,4 @@
 | **BDO Canada** | Co-op or Intern, Assurance - Sault Ste. Marie - January 2027 | Ontario +1 | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Sault-Ste-Marie/Co-op-or-Intern--Assurance---Sault-Ste-Marie---January-2027_JR6811) | Aug 14 |
 | **IKO Roofing Industries** | Customer Supply Chain Co-Op | Ontario +1 | [Apply](https://iko.wd3.myworkdayjobs.com/iko_careers/job/brampton-on/customer-supply-chain-associate_req-10192) | Aug 5 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

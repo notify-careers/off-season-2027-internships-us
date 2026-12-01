@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 Off-season 2027 internships: winter and spring, fall, co-op and off-cycle terms in tech, business and engineering. Started terms drop off. Updated weekly.
 
@@ -142,4 +142,4 @@ Off-season 2027 internships: winter and spring, fall, co-op and off-cycle terms 
 - Found a broken link or a role that has closed? Open an issue.
 - Browse every open role with filters at [notify.careers](https://notify.careers/?utm_source=github&utm_medium=list).
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

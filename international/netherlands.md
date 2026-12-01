@@ -1,6 +1,6 @@
 # Spring, Fall & Co-op Internships 2027 in Netherlands
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 12 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -28,4 +28,4 @@
 | **Barclays** | International Corporate Banking Off Cycle Internship Programme 2027 Amsterdam | North Holland +1 | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/amsterdam-som-building/international-corporate-banking-off-cycle-internship-programme-2027-amsterdam_jr-0000132400) | Sep 18 |
 | **Mondelez International** | Internship Mondelez (LU, Oreo, Milka...) Brand Management, , E-commerce & Shopper Activation – Breda, Netherl… | Breda +1 | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/external/job/breda-netherlands/internship-mondelez--lu--oreo--milka--brand-management-----e-commerce---shopper-activation---breda--netherlands--m-f----6-months---january-february-2027_r-177061) | Sep 7 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
